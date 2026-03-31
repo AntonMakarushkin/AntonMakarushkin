@@ -59,9 +59,3 @@
 
 - 📧 Email: anton1402@mail.ru
 - 📱 Telegram: @makarushkin_anton
-
-## Статистика GitHub
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=[ваш_username]&show_icons=true&theme=radical)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=[ваш_username]&layout=compact&theme=radical)
